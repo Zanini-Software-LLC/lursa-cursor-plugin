@@ -1,0 +1,31 @@
+{
+  "name": "lursa",
+  "displayName": "Lursa AI",
+  "version": "1.0.0",
+  "description": "Ground Cursor agents in Lursa AI's curated knowledge graphs of code and API documentation. Connects to the hosted Lursa MCP server and includes the lursa-cursor skill for filtered discovery and targeted graph queries.",
+  "author": {
+    "name": "Zanini Software LLC"
+  },
+  "publisher": "Zanini Software LLC",
+  "homepage": "https://app.lursa.ai",
+  "repository": "https://github.com/Zanini-Software-LLC/lursa-cursor-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "lursa",
+    "mcp",
+    "knowledge-graph",
+    "code-intelligence",
+    "api-docs",
+    "neo4j"
+  ],
+  "category": "integrations",
+  "tags": [
+    "lursa",
+    "mcp",
+    "knowledge-graph",
+    "documentation"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "lursa": {
+      "type": "http",
+      "url": "https://mcp.lursa.ai/mcp"
+    }
+  }
+}
